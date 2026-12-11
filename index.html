@@ -1,0 +1,2124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>admission 2026-27</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/Form_style.css">
+    
+    <style>
+/* Header, Admissions banner, Footer, Sticky bar aur Back to Top */
+:root {
+  --bs-blue: #0d6efd;
+  --bs-indigo: #6610f2;
+  --bs-purple: #6f42c1;
+  --bs-pink: #d63384;
+  --bs-red: #dc3545;
+  --bs-orange: #fd7e14;
+  --bs-yellow: #ffc107;
+  --bs-green: #198754;
+  --bs-teal: #20c997;
+  --bs-cyan: #0dcaf0;
+  --bs-black: #000;
+  --bs-white: #fff;
+  --bs-gray: #6c757d;
+  --bs-gray-dark: #343a40;
+  --bs-gray-100: #f8f9fa;
+  --bs-gray-200: #e9ecef;
+  --bs-gray-300: #dee2e6;
+  --bs-gray-400: #ced4da;
+  --bs-gray-500: #adb5bd;
+  --bs-gray-600: #6c757d;
+  --bs-gray-700: #495057;
+  --bs-gray-800: #343a40;
+  --bs-gray-900: #212529;
+  --bs-primary: #0d6efd;
+  --bs-secondary: #6c757d;
+  --bs-success: #198754;
+  --bs-info: #0dcaf0;
+  --bs-warning: #ffc107;
+  --bs-danger: #dc3545;
+  --bs-light: #f8f9fa;
+  --bs-dark: #212529;
+  --bs-primary-rgb: 13, 110, 253;
+  --bs-secondary-rgb: 108, 117, 125;
+  --bs-success-rgb: 25, 135, 84;
+  --bs-info-rgb: 13, 202, 240;
+  --bs-warning-rgb: 255, 193, 7;
+  --bs-danger-rgb: 220, 53, 69;
+  --bs-light-rgb: 248, 249, 250;
+  --bs-dark-rgb: 33, 37, 41;
+  --bs-primary-text-emphasis: #052c65;
+  --bs-secondary-text-emphasis: #2b2f32;
+  --bs-success-text-emphasis: #0a3622;
+  --bs-info-text-emphasis: #055160;
+  --bs-warning-text-emphasis: #664d03;
+  --bs-danger-text-emphasis: #58151c;
+  --bs-light-text-emphasis: #495057;
+  --bs-dark-text-emphasis: #495057;
+  --bs-primary-bg-subtle: #cfe2ff;
+  --bs-secondary-bg-subtle: #e2e3e5;
+  --bs-success-bg-subtle: #d1e7dd;
+  --bs-info-bg-subtle: #cff4fc;
+  --bs-warning-bg-subtle: #fff3cd;
+  --bs-danger-bg-subtle: #f8d7da;
+  --bs-light-bg-subtle: #fcfcfd;
+  --bs-dark-bg-subtle: #ced4da;
+  --bs-primary-border-subtle: #9ec5fe;
+  --bs-secondary-border-subtle: #c4c8cb;
+  --bs-success-border-subtle: #a3cfbb;
+  --bs-info-border-subtle: #9eeaf9;
+  --bs-warning-border-subtle: #ffe69c;
+  --bs-danger-border-subtle: #f1aeb5;
+  --bs-light-border-subtle: #e9ecef;
+  --bs-dark-border-subtle: #adb5bd;
+  --bs-white-rgb: 255, 255, 255;
+  --bs-black-rgb: 0, 0, 0;
+  --bs-font-sans-serif:
+    system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans",
+    "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  --bs-font-monospace:
+    SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New",
+    monospace;
+  --bs-gradient: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.15),
+    rgba(255, 255, 255, 0)
+  );
+  --bs-body-font-size: 1rem;
+  --bs-body-font-weight: 400;
+  --bs-body-line-height: 1.5;
+  --bs-body-color-rgb: 33, 37, 41;
+  --bs-body-bg: #fff;
+  --bs-body-bg-rgb: 255, 255, 255;
+  --bs-emphasis-color: #000;
+  --bs-emphasis-color-rgb: 0, 0, 0;
+  --bs-secondary-color: rgba(33, 37, 41, 0.75);
+  --bs-secondary-color-rgb: 33, 37, 41;
+  --bs-secondary-bg: #e9ecef;
+  --bs-secondary-bg-rgb: 233, 236, 239;
+  --bs-tertiary-color: rgba(33, 37, 41, 0.5);
+  --bs-tertiary-color-rgb: 33, 37, 41;
+  --bs-tertiary-bg: #f8f9fa;
+  --bs-tertiary-bg-rgb: 248, 249, 250;
+  --bs-heading-color: inherit;
+  --bs-link-color: #0d6efd;
+  --bs-link-color-rgb: 13, 110, 253;
+  --bs-link-decoration: underline;
+  --bs-link-hover-color: #0a58ca;
+  --bs-link-hover-color-rgb: 10, 88, 202;
+  --bs-code-color: #d63384;
+  --bs-highlight-color: #212529;
+  --bs-highlight-bg: #fff3cd;
+  --bs-border-width: 1px;
+  --bs-border-style: solid;
+  --bs-border-color: #dee2e6;
+  --bs-border-color-translucent: rgba(0, 0, 0, 0.175);
+  --bs-border-radius-sm: 0.25rem;
+  --bs-border-radius-lg: 0.5rem;
+  --bs-border-radius-xl: 1rem;
+  --bs-border-radius-xxl: 2rem;
+  --bs-border-radius-2xl: var(--bs-border-radius-xxl);
+  --bs-border-radius-pill: 50rem;
+  --bs-box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  --bs-box-shadow-sm: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  --bs-box-shadow-lg: 0 1rem 3rem rgba(0, 0, 0, 0.175);
+  --bs-box-shadow-inset: inset 0 1px 2px rgba(0, 0, 0, 0.075);
+  --bs-focus-ring-width: 0.25rem;
+  --bs-focus-ring-opacity: 0.25;
+  --bs-focus-ring-color: rgba(13, 110, 253, 0.25);
+  --bs-form-valid-color: #198754;
+  --bs-form-valid-border-color: #198754;
+  --bs-form-invalid-color: #dc3545;
+  --bs-form-invalid-border-color: #dc3545;
+}
+*:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+),
+*:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  )::after,
+*:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  )::before {
+  box-sizing: border-box;
+}
+@media (prefers-reduced-motion: no-preference) {
+  :root {
+    scroll-behavior: smooth;
+  }
+}
+:where(
+  .site-header,
+  .admissions-banner,
+  .site-footer,
+  .sticky-admissions-cta,
+  .back-to-top
+) {
+  font-family: var(--bs-body-font-family);
+  font-size: var(--bs-body-font-size);
+  font-weight: var(--bs-body-font-weight);
+  line-height: var(--bs-body-line-height);
+  color: var(--bs-body-color);
+  text-align: var(--bs-body-text-align);
+  -webkit-text-size-adjust: 100%;
+}
+h2:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+),
+h3:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--bs-heading-color);
+}
+@media (min-width: 1200px) {
+  h2:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+    font-size: 2rem;
+  }
+}
+h3:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  font-size: calc(1.3rem + 0.6vw);
+}
+@media (min-width: 1200px) {
+  h3:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+    font-size: 1.75rem;
+  }
+}
+p:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+strong:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  font-weight: bolder;
+}
+small:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  font-size: 0.875em;
+}
+a:hover:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+  --bs-link-color-rgb: var(--bs-link-hover-color-rgb);
+}
+img:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+),
+svg:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  vertical-align: middle;
+}
+button:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  border-radius: 0;
+}
+button:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  margin: 0;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+button:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  text-transform: none;
+}
+[type="button"]:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+),
+button:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  -webkit-appearance: button;
+}
+[type="button"]:not(:disabled):where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ),
+button:not(:disabled):where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+  cursor: pointer;
+}
+[hidden]:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  display: none !important;
+}
+:root {
+  --bs-breakpoint-xs: 0;
+  --bs-breakpoint-sm: 576px;
+  --bs-breakpoint-md: 768px;
+  --bs-breakpoint-lg: 992px;
+  --bs-breakpoint-xl: 1200px;
+  --bs-breakpoint-xxl: 1400px;
+}
+
+:root {
+  --bs-carousel-indicator-active-bg: #fff;
+  --bs-carousel-caption-color: #fff;
+ 
+}
+@font-face {
+  font-family: Anton;
+  src:
+    url("fonts/anton.woff2") format("woff2"),
+    url("https://subhash-kumar.github.io/nursing/fonts/anton.woff2")
+      format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src:
+    url("fonts/plus-jakarta-sans.woff2") format("woff2"),
+    url("https://subhash-kumar.github.io/nursing/fonts/plus-jakarta-sans.woff2")
+      format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+:root {
+  --red: #8c0005;
+  --bright-red: #e60008;
+  --ink: #282828;
+  --bs-body-font-family: "Plus Jakarta Sans", sans-serif;
+  --bs-body-color: var(--ink);
+  --bs-border-radius: 0.6rem;
+}
+*:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+img:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  max-width: 100%;
+  height: auto;
+}
+button:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+),
+a:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  touch-action: manipulation;
+}
+a:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  color: inherit;
+  text-decoration: none;
+}
+button:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  font: inherit;
+}
+button:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  transition:
+    background-color 0.18s,
+    color 0.18s,
+    box-shadow 0.18s;
+}
+button:focus-visible:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ),
+a:focus-visible:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+  outline: 3px solid #177bc4;
+  outline-offset: 4px;
+}
+button:hover:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+  cursor: pointer;
+}
+h2:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+),
+h3:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+),
+p:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  margin-top: 0;
+}
+h2:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  font-family: Anton, sans-serif;
+  font-weight: 400;
+  font-size: clamp(36px, 4.5vw, 72px);
+  line-height: 1.22;
+  margin-bottom: 28px;
+}
+p:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  font-size: clamp(15px, 1.125vw, 18px);
+  line-height: 1.6;
+}
+.site-header {
+  height: 80px;
+  background: white;
+  position: relative;
+  z-index: 10;
+}
+.header-inner {
+  width: 92.5%;
+  max-width: 1480px;
+  height: 100%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.brand-lockup {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.nims-logo {
+  width: 128px;
+}
+.anniversary-logo {
+  width: 80px;
+}
+.igauge-logo {
+  width: 122px;
+}
+.brand-divider {
+  height: 30px;
+  width: 1px;
+  background: #ddd;
+  margin: 0 22px;
+}
+.admission-phone {
+  width: 210px;
+  min-height: 51px;
+  padding: 8px 12px;
+  background: var(--bright-red);
+  border-radius: 40px;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.4;
+}
+.admission-phone-icon {
+  display: block;
+  width: 26px;
+  height: 26px;
+  flex: none;
+  fill: currentColor;
+}
+.admission-phone-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  white-space: nowrap;
+}
+.admission-phone span {
+  font-size: 12px;
+}
+.admission-phone strong {
+  font-size: 15px;
+}
+.admission-phone:hover {
+  background: #b80006;
+  color: white;
+}
+footer:where(
+  .site-header,
+  .site-header *,
+  .admissions-banner,
+  .admissions-banner *,
+  .site-footer,
+  .site-footer *,
+  .sticky-admissions-cta,
+  .sticky-admissions-cta *,
+  .back-to-top,
+  .back-to-top *
+) {
+  background: #0b0b0b;
+  color: #999;
+  text-align: center;
+  padding: 40px 20px 25px;
+}
+footer
+  p:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+  font-size: 10px;
+  margin: 12px 0 28px;
+}
+footer
+  small:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+  font-size: 9px;
+}
+.sticky-admissions-apply-icon {
+  display: none;
+}
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border: 1px solid #fff8;
+  background: var(--red);
+  color: white;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  font-size: 24px;
+  z-index: 20;
+  box-shadow: 0 3px 12px #0002;
+}
+@media (max-width: 991px) {
+  .site-header {
+    height: 75px;
+  }
+  .brand-divider {
+    margin-inline: 10px;
+  }
+  .nims-logo {
+    width: 110px;
+  }
+  .anniversary-logo {
+    width: 65px;
+  }
+  .igauge-logo {
+    width: 100px;
+  }
+  .admission-phone {
+    width: 185px;
+  }
+}
+@media (max-width: 575px) {
+  h2:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+    font-size: 36px;
+  }
+  .site-header {
+    height: 67px;
+  }
+  .header-inner {
+    width: 94%;
+    gap: 8px;
+  }
+  .brand-lockup {
+    gap: 5px;
+  }
+  .nims-logo {
+    width: 90px;
+  }
+  .anniversary-logo {
+    width: 47px;
+  }
+  .igauge-logo {
+    width: 72px;
+  }
+  .brand-divider {
+    height: 24px;
+    margin-inline: 5px;
+  }
+  .admission-phone {
+    width: 107px;
+    padding: 6px 4px;
+    gap: 4px;
+  }
+  .admission-phone-icon {
+    width: 14px;
+    height: 14px;
+  }
+  .admission-phone span {
+    font-size: 8px;
+  }
+  .admission-phone strong {
+    font-size: 9px;
+  }
+  .back-to-top {
+    right: 14px;
+    bottom: 14px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+  }
+  footer:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+    padding-block: 30px;
+  }
+  footer
+    p:where(
+      .site-header,
+      .site-header *,
+      .admissions-banner,
+      .admissions-banner *,
+      .site-footer,
+      .site-footer *,
+      .sticky-admissions-cta,
+      .sticky-admissions-cta *,
+      .back-to-top,
+      .back-to-top *
+    ) {
+    font-size: 9px;
+    line-height: 1.8;
+  }
+}
+@media (max-width: 575px) {
+  .admission-phone {
+    min-height: 44px;
+  }
+}
+@media (max-width: 575px) {
+  .brand-lockup {
+    flex-shrink: 0;
+  }
+  .admission-phone {
+    min-width: 0;
+    flex-shrink: 1;
+  }
+  .admission-phone strong {
+    white-space: nowrap;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ),
+  *:where(
+      .site-header,
+      .site-header *,
+      .admissions-banner,
+      .admissions-banner *,
+      .site-footer,
+      .site-footer *,
+      .sticky-admissions-cta,
+      .sticky-admissions-cta *,
+      .back-to-top,
+      .back-to-top *
+    ):before,
+  *:where(
+      .site-header,
+      .site-header *,
+      .admissions-banner,
+      .admissions-banner *,
+      .site-footer,
+      .site-footer *,
+      .sticky-admissions-cta,
+      .sticky-admissions-cta *,
+      .back-to-top,
+      .back-to-top *
+    ):after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+@media (max-width: 575px) {
+  footer:where(
+    .site-header,
+    .site-header *,
+    .admissions-banner,
+    .admissions-banner *,
+    .site-footer,
+    .site-footer *,
+    .sticky-admissions-cta,
+    .sticky-admissions-cta *,
+    .back-to-top,
+    .back-to-top *
+  ) {
+    padding-bottom: 90px;
+  }
+}
+.site-footer-brand:focus-visible {
+  outline: 3px solid #ffca6c;
+  outline-offset: 6px;
+}
+.site-footer {
+  padding: 28px 20px 0;
+  border-top: 1px solid #f1252c;
+  background: #090909;
+  color: #929292;
+}
+.site-footer-brand {
+  position: relative;
+  display: block;
+  width: clamp(160px, 13.3vw, 215px);
+  margin: 0 auto;
+}
+.site-footer-brand img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.site-footer .site-footer-address {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  margin: 22px 0 26px;
+  font-size: clamp(10px, 0.8vw, 12px);
+  line-height: 1.7;
+}
+.site-footer-address svg {
+  width: 13px;
+  height: 13px;
+  flex: none;
+}
+.site-footer-copyright {
+  margin-inline: -20px;
+  padding: 18px 20px;
+  border-top: 1px solid #292929;
+}
+.site-footer .site-footer-copyright small {
+  font-size: clamp(9px, 0.7vw, 11px);
+}
+@media (max-width: 767px) {
+  .site-footer {
+    padding-top: 26px;
+  }
+  .site-footer .site-footer-address {
+    align-items: flex-start;
+    max-width: 360px;
+    margin: 20px auto 24px;
+    font-size: 10px;
+  }
+  .site-footer-address svg {
+    margin-top: 3px;
+  }
+}
+
+.admissions-banner {
+  position: relative;
+  isolation: isolate;
+  max-width: 1600px;
+  margin-inline: auto;
+  overflow: hidden;
+  background: #ff2227;
+  color: #fff;
+}
+.admissions-banner-scene {
+  position: relative;
+  height: clamp(400px, 56.5vw, 904px);
+  background: #71b4ed;
+}
+.admissions-banner-campus {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+.admissions-banner h2 {
+  position: absolute;
+  z-index: 1;
+  top: 29%;
+  left: 0;
+  width: 100%;
+  margin: 0;
+  padding-inline: 16px;
+  color: #ffc833;
+  -webkit-text-stroke: clamp(1.5px, 0.16vw, 2.5px) #fff;
+  font:
+    400 clamp(56px, 11.1vw, 178px)/1.1 Anton,
+    sans-serif;
+  text-align: center;
+  text-transform: none;
+  white-space: nowrap;
+}
+.admissions-banner-graduate {
+  position: absolute;
+  z-index: 2;
+  left: 49%;
+  bottom: 0%;
+  width: auto;
+  max-width: none;
+  height: 60%;
+  transform: translateX(-50%);
+  pointer-events: none;
+}
+.admissions-banner-actions {
+  position: relative;
+  min-height: 254px;
+  padding: 64px 24px 40px;
+  text-align: center;
+}
+.admissions-banner-actions h3 {
+  margin: 0 0 24px;
+  color: #fff;
+  font:
+    400 clamp(28px, 3.6vw, 58px)/1.2 Anton,
+    sans-serif;
+  text-transform: none;
+}
+.admissions-banner-apply {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 200px;
+  min-height: 54px;
+  padding: 12px 28px;
+  border-radius: 100px;
+  background: #fff;
+  color: #e60008;
+  font-size: 18px;
+  font-weight: 700;
+  text-transform: none;
+}
+.admissions-banner-apply:hover {
+  background: #fff0e9;
+  color: #8c0005;
+}
+.admissions-banner-call {
+  position: absolute;
+  right: 5%;
+  bottom: 40px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-align: left;
+}
+.admissions-banner-phone-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  flex: none;
+  border-radius: 50%;
+  background: #fff;
+  color: #ff2227;
+}
+.admissions-banner-phone-icon svg {
+  width: 22px;
+  height: 22px;
+  fill: currentColor;
+}
+.admissions-banner-call small {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 14px;
+}
+.admissions-banner-call strong {
+  display: block;
+  font-size: clamp(20px, 2vw, 32px);
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.admissions-banner-call:hover {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.admissions-banner a:focus-visible {
+  outline: 3px solid #053555;
+  outline-offset: 5px;
+}
+@media (min-width: 768px) and (max-width: 1199px) {
+  .admissions-banner-actions {
+    min-height: 210px;
+    padding-top: 52px;
+    padding-bottom: 28px;
+  }
+  .admissions-banner-actions h3 {
+    margin-bottom: 20px;
+  }
+  .admissions-banner-apply {
+    min-width: 160px;
+    min-height: 46px;
+    font-size: 14px;
+  }
+  .admissions-banner-call {
+    right: 4%;
+    bottom: 28px;
+    gap: 9px;
+  }
+  .admissions-banner-phone-icon {
+    width: 36px;
+    height: 36px;
+  }
+  .admissions-banner-call small {
+    font-size: 11px;
+  }
+}
+@media (max-width: 767px) {
+  .admissions-banner-scene {
+    height: clamp(340px, 75vw, 510px);
+  }
+  .admissions-banner-campus {
+    object-position: center top;
+  }
+  .admissions-banner h2 {
+    top: 25%;
+    font-size: 10.5vw;
+    padding-inline: 8px;
+  }
+  .admissions-banner-graduate {
+    left: 50%;
+    bottom: -1%;
+    width: auto;
+    height: 77%;
+  }
+  .admissions-banner-actions {
+    min-height: 0;
+    padding: 48px 16px 28px;
+  }
+  .admissions-banner-actions h3 {
+    margin-bottom: 20px;
+    font-size: clamp(26px, 5.4vw, 40px);
+  }
+  .admissions-banner-apply {
+    min-width: 164px;
+    min-height: 46px;
+    font-size: 14px;
+  }
+  .admissions-banner-call {
+    position: static;
+    width: fit-content;
+    margin: 24px auto 0;
+    gap: 10px;
+  }
+  .admissions-banner-phone-icon {
+    width: 38px;
+    height: 38px;
+  }
+  .admissions-banner-phone-icon svg {
+    width: 18px;
+    height: 18px;
+  }
+  .admissions-banner-call small {
+    font-size: 11px;
+  }
+  .admissions-banner-call strong {
+    font-size: 21px;
+  }
+}
+@media (prefers-contrast: more) {
+  .admissions-banner h2 {
+    color: #fff;
+    -webkit-text-stroke: 0;
+    text-shadow: 0 2px 8px #000;
+  }
+}
+@media (max-width: 767px) {
+  footer
+    p:where(
+      .site-header,
+      .site-header *,
+      .admissions-banner,
+      .admissions-banner *,
+      .site-footer,
+      .site-footer *,
+      .sticky-admissions-cta,
+      .sticky-admissions-cta *,
+      .back-to-top,
+      .back-to-top *
+    ) {
+    font-size: 12px;
+  }
+  footer
+    small:where(
+      .site-header,
+      .site-header *,
+      .admissions-banner,
+      .admissions-banner *,
+      .site-footer,
+      .site-footer *,
+      .sticky-admissions-cta,
+      .sticky-admissions-cta *,
+      .back-to-top,
+      .back-to-top *
+    ) {
+    font-size: 11px;
+  }
+}
+@media (max-width: 575px) {
+  .header-inner {
+    width: calc(100% - 24px);
+    gap: 10px;
+  }
+  .brand-lockup {
+    flex: 1;
+    min-width: 0;
+    gap: 4px;
+  }
+  .nims-logo {
+    width: clamp(65px, 20vw, 90px);
+  }
+  .anniversary-logo {
+    width: clamp(31px, 9.5vw, 42px);
+  }
+  .igauge-logo {
+    width: clamp(46px, 14vw, 62px);
+  }
+  .brand-divider {
+    margin-inline: 4px;
+    height: 22px;
+  }
+  .admission-phone {
+    flex: none;
+    width: 110px;
+    min-height: 40px;
+  }
+  .admission-phone strong {
+    font-size: 9.5px;
+  }
+}
+:root {
+  --sticky-cta-height: 88px;
+}
+body {
+  padding-bottom: calc(
+    var(--sticky-cta-height) + env(safe-area-inset-bottom, 0px)
+  );
+}
+html {
+  scroll-padding-bottom: calc(var(--sticky-cta-height) + 16px);
+}
+.sticky-admissions-cta {
+  position: fixed;
+  z-index: 1000;
+  inset: auto 0 0;
+  padding: 0 24px env(safe-area-inset-bottom, 0px);
+  background: linear-gradient(100deg, #ae0010, #e60018);
+  color: #fff;
+  box-shadow: 0 -4px 20px #58000c25;
+}
+.sticky-admissions-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  max-width: 1400px;
+  min-height: var(--sticky-cta-height);
+  margin-inline: auto;
+}
+.sticky-admissions-inner h2 {
+  margin: 0;
+  color: #fff;
+  font:
+    400 clamp(26px, 2.5vw, 40px)/1.2 Anton,
+    sans-serif;
+}
+.sticky-admissions-apply {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  flex: none;
+  min-height: 48px;
+  min-width: 170px;
+  padding: 10px 24px;
+  border-radius: 999px;
+  background: #fff;
+  color: #b80013;
+  font: 700 17px/1.4 var(--bs-body-font-family);
+}
+.sticky-admissions-apply:hover {
+  background: #fff1d9;
+  color: #8c0005;
+}
+.sticky-admissions-call {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  flex: none;
+}
+.sticky-admissions-call svg {
+  display: block;
+  width: 48px;
+  height: 48px;
+  fill: currentColor;
+  flex: none;
+}
+.sticky-admissions-call small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.4;
+}
+.sticky-admissions-call strong {
+  display: block;
+  font-size: clamp(17px, 1.8vw, 26px);
+  line-height: 1.4;
+  white-space: nowrap;
+}
+.sticky-admissions-call:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.sticky-admissions-cta a:focus-visible {
+  outline: 3px solid #ffe174;
+  outline-offset: 4px;
+}
+.back-to-top {
+  bottom: calc(
+    var(--sticky-cta-height) + env(safe-area-inset-bottom, 0px) + 16px
+  );
+}
+.sticky-admissions-cta[hidden] {
+  display: none;
+}
+body.sticky-cta-hidden {
+  padding-bottom: 0;
+}
+body.sticky-cta-hidden .back-to-top {
+  bottom: 20px;
+}
+@media (max-width: 700px) {
+  :root {
+    --sticky-cta-height: 64px;
+  }
+  .sticky-admissions-cta {
+    padding-inline: 10px;
+  }
+  .sticky-admissions-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto auto;
+    gap: 8px;
+    padding-block: 8px;
+  }
+  .sticky-admissions-inner h2 {
+    min-width: 0;
+    font-size: clamp(11px, 3.2vw, 18px);
+    white-space: normal;
+  }
+  .sticky-admissions-apply {
+    min-width: 0;
+    min-height: 44px;
+    padding: 8px;
+    font-size: clamp(10px, 2.8vw, 14px);
+    gap: 4px;
+    white-space: nowrap;
+  }
+  .sticky-admissions-apply > span {
+    display: none;
+  }
+  .sticky-admissions-call {
+    justify-self: end;
+    gap: 4px;
+    min-height: 44px;
+  }
+  .sticky-admissions-call svg {
+    width: 28px;
+    height: 28px;
+  }
+  .sticky-admissions-call strong {
+    font-size: clamp(11px, 3vw, 15px);
+  }
+  .sticky-admissions-call small {
+    font-size: 9px;
+  }
+}
+@media print {
+  .sticky-admissions-cta {
+    display: none;
+  }
+  body {
+    padding-bottom: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  :root {
+    --sticky-cta-height: 48px;
+  }
+  html {
+    scroll-padding-top: 0;
+  }
+  .site-header {
+    position: relative;
+    top: auto;
+    z-index: 10;
+    height: 72px;
+    background: #fff;
+    box-shadow: 0 1px 4px #0000000d;
+  }
+  .header-inner {
+    width: calc(100% - 24px);
+    gap: 12px;
+  }
+  .brand-lockup {
+    flex: 0 0 auto;
+    gap: 0;
+  }
+  .nims-logo {
+    width: 104px;
+    height: auto;
+  }
+  .anniversary-logo,
+  .brand-divider,
+  .igauge-logo {
+    display: none;
+  }
+  .admission-phone {
+    flex: none;
+    width: clamp(136px, 44vw, 174px);
+    min-height: 42px;
+    padding: 7px 9px;
+    gap: 7px;
+    border-radius: 5px;
+    background: #d71926;
+    line-height: 1.25;
+  }
+  .admission-phone-icon {
+    width: 23px;
+    height: 23px;
+  }
+  .admission-phone-copy {
+    text-align: left;
+    gap: 2px;
+  }
+  .admission-phone span {
+    font-size: clamp(8px, 2.5vw, 10px);
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+  .admission-phone strong {
+    font-size: clamp(10px, 3.1vw, 12px);
+    font-weight: 800;
+  }
+  .sticky-admissions-cta {
+    padding-inline: 0;
+    background: #d71926;
+    box-shadow: 0 -2px 10px #00000012;
+  }
+  .sticky-admissions-inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0;
+    min-height: var(--sticky-cta-height);
+    padding-block: 0;
+  }
+  .sticky-admissions-inner h2 {
+    display: none !important;
+  }
+  .sticky-admissions-apply {
+    width: 100%;
+    min-width: 0;
+    min-height: var(--sticky-cta-height);
+    padding: 10px 6px;
+    gap: 6px;
+    border-radius: 0;
+    border-right: 1px solid #ffffff40;
+    background: transparent;
+    color: #fff;
+    font-size: clamp(13px, 4.2vw, 17px);
+    font-weight: 800;
+    white-space: nowrap;
+  }
+  .sticky-admissions-apply:hover,
+  .sticky-admissions-call:hover {
+    background: #bd1320;
+    color: #fff;
+    text-decoration: none;
+  }
+  .sticky-admissions-apply-icon {
+    display: block;
+    width: 17px;
+    height: 17px;
+    flex: none;
+    fill: currentColor;
+  }
+  .sticky-admissions-apply > span {
+    display: none !important;
+  }
+  .sticky-admissions-call {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: var(--sticky-cta-height);
+    padding: 10px 6px;
+    gap: 6px;
+    text-align: center;
+  }
+  .sticky-admissions-call svg {
+    display: block;
+    width: 18px;
+    height: 18px;
+  }
+  .sticky-admissions-call .sticky-call-country-code,
+  .sticky-admissions-call small {
+    display: none !important;
+  }
+  .sticky-admissions-call strong {
+    font-size: clamp(13px, 4.2vw, 17px);
+    font-weight: 800;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+  .sticky-admissions-cta a:focus-visible {
+    outline-offset: -4px;
+  }
+}
+@media (max-width: 767px) {
+  .site-header {
+    height: 72px;
+  }
+}
+
+button.back-to-top {
+  text-align: center;
+}
+
+/* Mobile view: horizontal scroll band */
+@media (max-width: 767px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+    overflow-x: clip;
+  }
+  .container img,
+  .container iframe,
+  .container table,
+  .container input,
+  .container select,
+  .container textarea {
+    max-width: 100%;
+  }
+  .step-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+}
+    </style>
+    <style>
+/* ===== Apply section: form + steps ===== */
+.adm-apply {
+  --adm-red: #cf2027;
+  --adm-ink: #1f2430;
+  --adm-muted: #545b6b;
+  --adm-line: #eadfe0;
+  background: linear-gradient(180deg, #fff5f5 0, #fafafb 320px);
+  font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  color: var(--adm-ink);
+  padding: 40px 20px 56px;
+}
+.adm-apply *,
+.adm-apply *::before,
+.adm-apply *::after {
+  box-sizing: border-box;
+}
+.adm-wrap {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(320px, 400px);
+  grid-template-areas:
+    "head form"
+    "steps form";
+  grid-template-rows: auto 1fr;
+  column-gap: 40px;
+  align-items: start;
+}
+.adm-head { grid-area: head; margin-bottom: 28px; }
+.adm-head h1 {
+  margin: 0 0 8px;
+  font: 400 clamp(30px, 4vw, 48px)/1.2 Anton, sans-serif;
+  color: var(--adm-red);
+}
+.adm-head p { margin: 0; font-size: 17px; color: var(--adm-muted); }
+
+.adm-form { grid-area: form; min-width: 0; margin: 0; padding: 0; }
+.adm-form-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 16px 44px rgba(90, 10, 15, 0.14);
+}
+.adm-form-title {
+  background: var(--adm-red);
+  color: #fff;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 800;
+  padding: 16px;
+}
+.adm-form .main_form { background: #fff; padding: 20px; min-height: 360px; }
+.adm-form img,
+.adm-form iframe,
+.adm-form input,
+.adm-form select,
+.adm-form textarea { max-width: 100%; }
+
+.adm-process { grid-area: steps; min-width: 0; }
+.adm-apply ol.adm-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  counter-reset: step;
+}
+.adm-apply li.adm-step {
+  counter-increment: step;
+  position: relative;
+  padding: 0 0 20px 64px;
+  margin: 0;
+}
+.adm-apply li.adm-step::before {
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: 14px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--adm-red);
+  color: #fff;
+  font-weight: 800;
+  font-size: 18px;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 0 0 6px #fbe3e4;
+  z-index: 1;
+}
+.adm-apply li.adm-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 21px;
+  top: 58px;
+  bottom: -14px;
+  width: 2px;
+  background: #f0b9bc;
+}
+.adm-card {
+  background: #fff;
+  border: 1px solid var(--adm-line);
+  border-radius: 14px;
+  padding: 20px 24px;
+  box-shadow: 0 3px 12px rgba(31, 36, 48, 0.05);
+}
+.adm-apply .adm-card h3 {
+  margin: 0 0 12px;
+  padding: 0;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.35;
+  color: var(--adm-ink);
+}
+.adm-apply .adm-card ul { list-style: none; margin: 0; padding: 0; }
+.adm-apply .adm-card li {
+  position: relative;
+  margin: 0 0 10px;
+  padding-left: 20px;
+  font-size: 15px;
+  line-height: 1.65;
+  color: var(--adm-muted);
+  overflow-wrap: anywhere;
+}
+.adm-apply .adm-card li:last-child { margin-bottom: 0; }
+.adm-apply .adm-card li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 9px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--adm-red);
+}
+.adm-apply .adm-card strong { color: var(--adm-red); white-space: nowrap; }
+
+@media (max-width: 899px) {
+  .adm-wrap {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "head" "form" "steps";
+    grid-template-rows: none;
+    max-width: 640px;
+  }
+  .adm-head { text-align: center; margin-bottom: 20px; }
+  .adm-form { margin-bottom: 32px; }
+}
+@media (max-width: 575px) {
+  .adm-apply { padding: 24px 14px 36px; }
+  .adm-form .main_form { padding: 14px; min-height: 300px; }
+  .adm-apply li.adm-step { padding-left: 44px; padding-bottom: 16px; }
+  .adm-apply li.adm-step::before {
+    width: 30px;
+    height: 30px;
+    top: 14px;
+    font-size: 14px;
+    box-shadow: 0 0 0 4px #fbe3e4;
+  }
+  .adm-apply li.adm-step:not(:last-child)::after { left: 14px; top: 44px; }
+  .adm-card { padding: 16px; }
+  .adm-apply .adm-card h3 { font-size: 17px; }
+  .adm-apply .adm-card li { font-size: 14px; padding-left: 16px; }
+}
+
+/* Desktop: form sticky rahe, steps scroll hon */
+@media (min-width: 900px) {
+  /* body par overflow hidden ho to sticky kaam nahi karta */
+  html,
+  body {
+    overflow: visible !important;
+    overflow-x: clip !important;
+  }
+  .adm-apply section.adm-form {
+    position: sticky;
+    top: 20px;
+  }
+  .adm-form-card {
+    display: flex;
+    flex-direction: column;
+    /* neeche wale sticky bar (88px) ke liye jagah chhodo */
+    max-height: calc(100vh - 128px);
+  }
+  .adm-form-title {
+    flex: none;
+  }
+  .adm-form .main_form {
+    min-height: 0;
+    overflow-y: auto;
+  }
+}
+    </style>
+</head>
+
+<body>
+     <header class="site-header">
+              <div class="header-inner">
+                     <a aria-label="NIMS University home" class="brand-lockup" href="#">
+                            <img alt="NIMS University Rajasthan, Jaipur" class="nims-logo" decoding="async" height="81" loading="eager" src="images/nims-university-logo.webp" width="229">
+                            <img alt="26 glorious years" class="anniversary-logo" decoding="async" height="131" loading="eager" src="images/nims-26th-anniversary.webp" width="233">
+                            <span class="brand-divider"></span>
+                            <img alt="QS I-GAUGE Diamond" class="igauge-logo" decoding="async" height="53" loading="eager" src="images/qs-i-gauge-diamond-logo.webp" width="141">
+                     </a>
+                     <a class="admission-phone" href="tel:18001201020">
+                            <svg aria-hidden="true" class="admission-phone-icon" viewBox="0 0 24 24">
+                                   <path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24c1.1.36 2.3.54 3.6.54a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.18 2.5.54 3.6a1 1 0 0 1-.24 1z"></path>
+                            </svg>
+                            <div class="admission-phone-copy">
+                                   <span>Admission Expert</span>
+                                   <strong>18001201020</strong>
+                            </div>
+                     </a>
+              </div>
+       </header>
+
+    <!-- <section class="logo-section row justify-content-around align-items-center d-flex container m-auto mt-5">
+        <div class="col-md-4 col-12 d-flex justify-content-around align-items-center"><img alt="" class="nims-img"
+                src="/images/nims.png?1746011244" />
+            <div class="carousel slide px-2 pt-4" data-bs-interval="2000" data-bs-ride="carousel"
+                id="carouselExampleSlidesOnly">
+                <div class="carousel-inner">
+                    <div class="carousel-item active"><img alt="diamond" src="/images/diamond.png?1746011244" /></div>
+
+                    <div class="carousel-item"><img alt="Naac" src="/images/naac.png?1746011244" /></div>
+
+                    <div class="carousel-item"><img alt="nirf" src="/images/nirf.png?1746011244" /></div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- form and instruction start-->
+    <main class="adm-apply">
+        <div class="adm-wrap">
+            <header class="adm-head">
+                <h1>Admissions open for 2026-27</h1>
+                <p>Apply online in 5 simple steps</p>
+            </header>
+
+            <section id="application-form" class="adm-form facebook-form" aria-label="Application form">
+                <div class="adm-form-card">
+                    <div class="adm-form-title">Apply for Admission 2027–28</div>
+                    <div class="main_form">
+                        <div class="formContainer form-absolute block-class link-border form-position-right color-class icon-class">
+                            {{RegistrationForm}}</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="adm-process" aria-label="Application steps">
+                <ol class="adm-steps">
+                    <li class="adm-step">
+                        <div class="adm-card">
+                            <h3>Signup</h3>
+                            <ul>
+                            <li>Register onto Nims Admit Portal with basic details (Name, Email ID, Mobile No., State). Your email id will act as your username for the portal and password will be set by you after registering on the portal</li>
+                            <li>You will get a mail on your registered email id regarding the Login Credentials</li>
+                            <li>Login to the Nims Admit Portal with already created username/password</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="adm-step">
+                        <div class="adm-card">
+                            <h3>Complete your Profile</h3>
+                            <ul>
+                            <li>Apply Online with Step-by-Step Instructions.</li>
+                            <li>Fill the application form</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="adm-step">
+                        <div class="adm-card">
+                            <h3>Make Payment</h3>
+                            <ul>
+                            <li>Pay Your Fee Using Application fees of <strong>Rs. 600/-</strong></li>
+                            <!-- <li>For Ph.D. and B.Sc. Nursing pay Application fees of <strong>Rs. 2000/-</strong></li> -->
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="adm-step">
+                        <div class="adm-card">
+                            <h3>Upload Documents</h3>
+                            <ul>
+                             <li>Upload the documents.</li> 
+                            <li>Recent Photograph Passport Size Photograph: The dimensions of the photograph should be 3.5 x 4.5cm width. Scanned photograph should be in jpg, gif, png, jpeg, bmp format for online submission</li>
+                            <li><b>Date of Birth</b> proof (Matric certificate)</li>
+                            <li><b>Qualifying exam Certificate/ Marksheet.</b> Attach Class X mark sheet or other qualifying marksheet as applicable. Scanned mark sheet should be in jpg, gif, png, jpeg, bmp, pdf format for online submission</li>
+                            <li>All the submitted documents are to be verified from the originals within the prescribed timelines</li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li class="adm-step">
+                        <div class="adm-card">
+                            <h3>Complete Your Registration</h3>
+                            <ul>
+                            <li>Deposit the Registration fee within the timelines prescribed by the university</li>
+                            <li>Deposit the 25% of First year Tuition fee to get enrolled</li>
+                            </ul>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+        </div>
+    </main>
+
+    <section aria-labelledby="admissions-actions-title" class="admissions-banner" id="admissions-banner">
+    <div class="admissions-banner-actions">
+     <h3 id="admissions-actions-title">Your Future Starts Here</h3>
+     <a class="admissions-banner-apply" href="#application-form">Apply Now</a>
+     <a class="admissions-banner-call" href="tel:18001201020">
+      <span aria-hidden="true" class="admissions-banner-phone-icon">
+       <svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24c1.1.36 2.3.54 3.6.54a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.18 2.5.54 3.6a1 1 0 0 1-.24 1z"></path></svg>
+      </span>
+      <span>
+       <small>Call Now</small>
+       <strong>18001201020</strong>
+      </span>
+     </a>
+    </div>
+   </section>
+
+
+   <footer class="site-footer">
+              <a aria-label="NIMS University, return to top" class="site-footer-brand" href="#">
+                     <img alt="NIMS University Rajasthan, Jaipur" decoding="async" height="163" loading="lazy" src="images/nims-university-logo-white.webp" width="466">
+              </a>
+              <p class="site-footer-address">
+                     <svg aria-hidden="true" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 10a3 3 0 1 1 0-6 3 3 0 0 1 0 6Z"></path>
+                     </svg>
+                     <span>Dr. B.S. Tomar City, Jaipur–Delhi Highway, Jaipur–303121, Rajasthan, INDIA</span>
+              </p>
+              <div class="site-footer-copyright"><small>© 2026 NIMS University | All rights reserved.</small></div>
+       </footer>
+
+       <!-- End Site Footer -->
+       <aside aria-label="Admissions quick actions" class="sticky-admissions-cta">
+   <div class="sticky-admissions-inner">
+    <h2>Your Future Starts Here</h2>
+    <a class="sticky-admissions-apply" href="#application-form">
+     <svg aria-hidden="true" class="sticky-admissions-apply-icon" viewBox="0 0 24 24">
+      <path d="M21.6 2.4a1 1 0 0 0-1.1-.2l-18 8a1 1 0 0 0 .1 1.9l7.2 2.1 2.1 7.2a1 1 0 0 0 1.9.1l8-18a1 1 0 0 0-.2-1.1ZM11.2 12.8l-5.4-1.6 11.5-5.1-6.1 6.7Zm1.6 5.4-1.6-5.4 6.7-6.1-5.1 11.5Z"></path>
+     </svg>
+     Apply Now <span aria-hidden="true">→</span>
+    </a>
+    <a class="sticky-admissions-call" href="tel:18001201020">
+     <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6.6 10.8a15.5 15.5 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24c1.1.36 2.3.54 3.6.54a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.6 21 3 13.4 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.3.18 2.5.54 3.6a1 1 0 0 1-.24 1z"></path></svg>
+     <span><small>Call Now</small><strong><span class="sticky-call-country-code"></span>18001201020</strong></span>
+    </a>
+   </div>
+  </aside> 
+
+    <!-- form and instruction end-->
+
+    <!-- <p style="float:right;">{{NpfBranding}}</p> -->
+
+
+    <script src="js/jquery1.12.4.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.sumoselectt.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/jquery.easing.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/comm.js"></script>
+
+    <!-- Sticky bar / Back to Top -->
+    <script>
+(() => {
+  'use strict';
+
+  function initStickyAdmissionsCTA() {
+    let frame;
+    const update = () => {
+      frame = undefined;
+      // har baar dhoondo, taaki baad mein load hua HTML bhi mil jaye
+      const cta = document.querySelector('.sticky-admissions-cta');
+      if (!cta) return;
+      const banner = document.querySelector('.admissions-banner');
+      const hide = Boolean(banner && banner.getBoundingClientRect().top < window.innerHeight);
+      cta.hidden = hide;
+      // doosri CSS [hidden] ko override kare tab bhi chhup jaye
+      if (hide) cta.style.setProperty('display', 'none', 'important');
+      else cta.style.removeProperty('display');
+      document.body.classList.toggle('sticky-cta-hidden', hide);
+    };
+    const schedule = () => {
+      if (frame === undefined) frame = requestAnimationFrame(update);
+    };
+    // capture: true, taaki kisi wrapper ke andar scroll ho tab bhi chale
+    window.addEventListener('scroll', schedule, {passive: true, capture: true});
+    window.addEventListener('resize', schedule);
+    window.addEventListener('load', schedule);
+    update();
+  }
+
+  function initBackToTop() {
+    const button = document.querySelector('.back-to-top');
+    if (!button) return;
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const update = () => { button.hidden = window.scrollY < 900; };
+    window.addEventListener('scroll', update, {passive: true});
+    button.addEventListener('click', () => window.scrollTo({
+      top: 0,
+      behavior: reduced.matches ? 'instant' : 'smooth'
+    }));
+    update();
+  }
+
+  function init() {
+    initStickyAdmissionsCTA();
+    initBackToTop();
+  }
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
+  else init();
+})();
+    </script>
+</body>
+
+</html>
